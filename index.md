@@ -14,7 +14,7 @@ title: Home
 - Makoto Enokizono (The University of Tokyo)
 - Taro Fujisawa (Tokyo Denki University)
 - Takumi Murayama (Purdue University) **Online**
-- Takeo Ohsawa (Nagoya University) **TBA**
+- Takeo Ohsawa (Nagoya University) 
 - Martin Sera (Kyoto University of Advanced Science)
 - Masakazu Takakura (Tokyo Metropolitan University)
 - Yuta Watanabe (Chuo University) **Online**
