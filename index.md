@@ -21,6 +21,8 @@ title: Home
 - Yuto Yamada (Institute of Science Tokyo)
 - Yangyang Zhang (University of Tsukuba)
 
+![](poster.png)
+
 
 ## Schedule
 TBA
@@ -100,6 +102,7 @@ If you plan to join the banquet, please fill out [this form](https://forms.offic
 
 ## Lunch map
 Here is a Lunch map near the University of Osaka [Lunch map](https://masataka123.github.io/AGCGSCV_Osaka_2027/material/lunch_map_E404.pdf)
+
 
 ## Access
 
