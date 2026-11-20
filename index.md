@@ -21,7 +21,7 @@ title: Home
 - Yuto Yamada (Institute of Science Tokyo)
 - Yangyang Zhang (University of Tsukuba)
 
-![](poster.png)
+![](https://masataka123.github.io/AGCGSCV_Osaka_2027/material/poster.png)
 
 
 ## Schedule
