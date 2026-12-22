@@ -19,7 +19,7 @@ title: Home
 - Masakazu Takakura (Tokyo Metropolitan University)
 - Yuta Watanabe (Chuo University) **Online**
 - Yuto Yamada (Institute of Science Tokyo)
-- Yangyang Zhang (University of Tsukuba)
+- Yangyang Zhang (Osaka Metropolitan University)
 
 ![](https://masataka123.github.io/AGCGSCV_Osaka_2027/material/poster.png)
 
